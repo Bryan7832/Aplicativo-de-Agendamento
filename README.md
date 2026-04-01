@@ -48,7 +48,8 @@ O projeto utiliza uma arquitetura baseada em:
 
 1. **Clone o repositório:**
 
-   ```https://github.com/Bryan7832/Aplicativo_De_Agendamentos.git
+   ```
+   https://github.com/Bryan7832/Aplicativo_De_Agendamentos.git
    ```
 
 2. **Instale as dependências:**
